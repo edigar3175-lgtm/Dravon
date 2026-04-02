@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Início</title>
+    <style>
+        body {
+            background-color: #222;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            text-align: center;
+        }
+        h1 {
+            font-size: 60px;
+            color: #00ffcc;
+        }
+        p {
+            font-size: 24px;
+        }
+        button {
+            margin: 10px;
+            padding: 10px 20px;
+            font-size: 18px;
+            background-color: #00ffcc;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #009999;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container" id="conteudo">
+        <h1>Bem-vindo!</h1>
+        <p>Você está no inicio se quiser fazer Dowlond tem que se registrar.
+        <p>Click em Entrar.</p>
+        <button onclick="mostrarLogin()">Entrar</button>
+    </div>
+
+    <script>
+        function mostrarLogin() {
+            // Substitui o conteúdo da div por novos botões
+            document.getElementById("conteudo").innerHTML = `
+                <h1>Escolha uma opção</h1>
+                <button>Login</button>
+                <br><br>
+                <button>Registrar-se</button>
+            `;
+        }
+    </script>
+</body>
+</html>
